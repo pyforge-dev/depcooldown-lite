@@ -35,7 +35,7 @@ depcooldown-lite --help
 Or download the single file (Python 3.9+, stdlib only, no extra packages):
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/alessio1999xx-debug/depcooldown-lite/main/depcooldown_lite.py
+curl -fsSLO https://raw.githubusercontent.com/pyforge-dev/depcooldown-lite/main/depcooldown_lite.py
 python3 depcooldown_lite.py --help
 ```
 
@@ -65,7 +65,7 @@ Only exact pins are checked (`name==version` lines in requirements files, every 
 
 ```yaml
 # any CI: run it as a step before installing
-- run: curl -fsSLO https://raw.githubusercontent.com/alessio1999xx-debug/depcooldown-lite/main/depcooldown_lite.py && python3 depcooldown_lite.py requirements.txt
+- run: curl -fsSLO https://raw.githubusercontent.com/pyforge-dev/depcooldown-lite/main/depcooldown_lite.py && python3 depcooldown_lite.py requirements.txt
 ```
 
 ## Already using pip --uploaded-prior-to or uv exclude-newer?
@@ -88,7 +88,7 @@ depcooldown-lite checks one `requirements*.txt` or `package-lock.json` against t
 
 One-time payment, yours to keep. No subscription. Full tool: [DepCooldown](https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite). Or get all 51 current PyForge tools and future ones with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) ($99, one payment).
 
-See also [pthguard-lite](https://github.com/alessio1999xx-debug/pthguard-lite), which scans a virtualenv for `.pth` startup backdoors.
+See also [pthguard-lite](https://github.com/pyforge-dev/pthguard-lite), which scans a virtualenv for `.pth` startup backdoors.
 
 ## Tests
 
@@ -100,14 +100,14 @@ The tests are offline: registry answers are faked.
 
 ## More free tools from the same author
 
-- [agentconfig-audit-lite](https://github.com/alessio1999xx-debug/agentconfig-audit-lite) — Audit MCP config for secrets: plaintext tokens and unpinned npx/uvx servers in `.mcp.json` and `CLAUDE.md`.
-- [agenttrail-scrub-lite](https://github.com/alessio1999xx-debug/agenttrail-scrub-lite) — Claude Code secret scanner: find API keys and tokens leaked in AI agent transcripts.
-- [cronpulse-lite](https://github.com/alessio1999xx-debug/cronpulse-lite) — Cron job monitoring in one Python file: alerts to Slack/Discord/webhook on failure or hang.
-- [homelab-doctor-lite](https://github.com/alessio1999xx-debug/homelab-doctor-lite) — Read-only homelab health check: stale images, exposed ports, expiring certs, silent cron, disk.
-- [imagenudge-lite](https://github.com/alessio1999xx-debug/imagenudge-lite) — Docker image update checker: find running containers with a newer image (digest or tag).
-- [pthguard-lite](https://github.com/alessio1999xx-debug/pthguard-lite) — Scan Python site-packages for malicious `.pth` files and startup backdoors.
-- [pulseping-lite](https://github.com/alessio1999xx-debug/pulseping-lite) — Check SSL certificate expiry and URL/port uptime from cron.
-- [secenv-lite](https://github.com/alessio1999xx-debug/secenv-lite) — Find `.env` files committed to git or missing from `.gitignore`, plus obvious API keys inside.
+- [agentconfig-audit-lite](https://github.com/pyforge-dev/agentconfig-audit-lite) — Audit MCP config for secrets: plaintext tokens and unpinned npx/uvx servers in `.mcp.json` and `CLAUDE.md`.
+- [agenttrail-scrub-lite](https://github.com/pyforge-dev/agenttrail-scrub-lite) — Claude Code secret scanner: find API keys and tokens leaked in AI agent transcripts.
+- [cronpulse-lite](https://github.com/pyforge-dev/cronpulse-lite) — Cron job monitoring in one Python file: alerts to Slack/Discord/webhook on failure or hang.
+- [homelab-doctor-lite](https://github.com/pyforge-dev/homelab-doctor-lite) — Read-only homelab health check: stale images, exposed ports, expiring certs, silent cron, disk.
+- [imagenudge-lite](https://github.com/pyforge-dev/imagenudge-lite) — Docker image update checker: find running containers with a newer image (digest or tag).
+- [pthguard-lite](https://github.com/pyforge-dev/pthguard-lite) — Scan Python site-packages for malicious `.pth` files and startup backdoors.
+- [pulseping-lite](https://github.com/pyforge-dev/pulseping-lite) — Check SSL certificate expiry and URL/port uptime from cron.
+- [secenv-lite](https://github.com/pyforge-dev/secenv-lite) — Find `.env` files committed to git or missing from `.gitignore`, plus obvious API keys inside.
 
 ## License
 
