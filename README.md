@@ -7,7 +7,22 @@ depcooldown-lite helps with a dependency cooldown for the pins you already commi
 - Optional `pip install`, or just download the one file. One file per run, no config, no state.
 - Flags: `--cooldown`, `--json`, `--version`. After `pip install`, use `depcooldown-lite` in place of `python3 depcooldown_lite.py`.
 
-Need `poetry.lock` / `uv.lock` / pnpm / Yarn, a suggested older version, or an offline cache? That is the full [DepCooldown](https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) (one-time payment, yours to keep, no subscription). A table later in this README lists what lite does and what the paid tool adds. Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) ($99, one payment).
+Need `poetry.lock` / `uv.lock` / pnpm / Yarn, a suggested older version, or an offline cache? That is the full [DepCooldown](https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) (one-time payment, yours to keep, no subscription). A table later in this README lists what lite does and what the paid tool adds. Or get all 51 current PyForge tools and future ones with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) ($99, one payment).
+
+## Demo
+
+![Real terminal output of depcooldown-lite — 7-day cooldown on requests==2.28.1, recorded 7 Dec 2026 (Europe/Rome), exit code 0.](docs/demo-output.svg)
+
+Recorded 7 Dec 2026 (Europe/Rome) on this box; real command and output, no simulated results.
+
+```console
+$ python3 depcooldown_lite.py requirements.txt -c 7
+1 pinned pypi packages in requirements.txt, cooldown 7 days
+  OK         requests==2.28.1  (1622.1 days old)
+OK: nothing inside the cooldown
+```
+
+Exit code `0`.
 
 ## Install
 
@@ -57,7 +72,7 @@ Only exact pins are checked (`name==version` lines in requirements files, every 
 
 New pip versions have `--uploaded-prior-to` and uv has `exclude-newer`, which stop the resolver from picking very new releases at install time. If those cover you, use them. depcooldown-lite is for checking the pins you **already** committed, in Python and npm projects alike, with a plain exit code.
 
-## depcooldown-lite vs DepCooldown
+## Lite vs Pro
 
 depcooldown-lite checks one `requirements*.txt` or `package-lock.json` against the live registry and tells you which pins are too new. That's it.
 
@@ -71,7 +86,7 @@ depcooldown-lite checks one `requirements*.txt` or `package-lock.json` against t
 | Reviewed, expiring allow-list overrides | No | Yes (`--allow`, `--allow-file`) |
 | Output | Plain text or `--json` | Text plus a Markdown CI summary (`--markdown-summary`) |
 
-One-time payment, yours to keep. No subscription. Full tool: [DepCooldown](https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite). Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) ($99, one payment).
+One-time payment, yours to keep. No subscription. Full tool: [DepCooldown](https://py-forge.com/products/depcooldown-dependency-release-age-gate?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite). Or get all 51 current PyForge tools and future ones with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=depcooldown-lite) ($99, one payment).
 
 See also [pthguard-lite](https://github.com/alessio1999xx-debug/pthguard-lite), which scans a virtualenv for `.pth` startup backdoors.
 

@@ -1,0 +1,6 @@
+{"version":2,"width":88,"height":8,"timestamp":0,"env":{"TERM":"xterm-256color","SHELL":"/bin/bash"}}
+[0.0,"o","$ python3 depcooldown_lite.py requirements.txt -c 7\n"]
+[0.05,"o","1 pinned pypi packages in requirements.txt, cooldown 7 days\n"]
+[0.1,"o","  OK         requests==2.28.1  (1622.1 days old)\n"]
+[0.15,"o","OK: nothing inside the cooldown\n"]
+[0.2,"o","[exit 0]\n"]
